@@ -1,8 +1,8 @@
 This framework is being built up to support both primary UI Systems for Unity Engine, **Immediate-Mode GUI** and **UI Toolkit**.
 
-Immediate-Mode GUI is mostly supported, though some advanced features currently aren't available yet such as automatically-focused UI Controls. There are elements that have to be done manually and will in due course be included into Cappuccino.
+**Immediate-Mode GUI** is mostly supported, though some advanced features currently aren't available yet such as automatically-focused UI Controls. There are elements that have to be done manually and will in due course be included into Cappuccino.
 
-UI Toolkit is being worked on and this is rapidly evolving behind the scenes, especially due to the necessity of it with Cappuccino's Visual Scripting requiring a lot of the features of UI toolkit.
+**UI Toolkit** is being worked on and this is rapidly evolving behind the scenes, especially due to the necessity of it with Cappuccino's Visual Scripting requiring a lot of the features of UI toolkit.
 
 Cappuccino has a few extra notable features:
 - **USS Object Model**  

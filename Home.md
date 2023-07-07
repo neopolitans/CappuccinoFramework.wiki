@@ -1,1 +1,5 @@
-Welcome to the CappuccinoFramework wiki!
+# Welcome to Cappuccino Framework
+
+Cappuccino Framework is a Utility for Unity Engine made to assist with plugin and editor development. My goal is to provide students and beginners to Unity Engine a more cohesive, direct and well documented experience for creating Plugins, Editors and Inspectors. Cappuccino is devoted to maintaining full compatibility with everything Unity Engine has to offer so that seasoned developers can harness the best of all worlds while beginners can get their foot in the door early!
+
+This wiki will cover everything Cappuccino has to offer. Getting Started guides, Supported features, upcoming developments to the framework and some of the more obscure things will be laid out for everyone here. It'll take time to document everything as helpfully as possible but this wiki should be an invaluable resource on the journey to customizing your Unity Engine experience!
